@@ -1,0 +1,1 @@
+let data={settings:{},products:[],reviews:[]};async function load(){const r=await fetch('/api/data',{cache:'no-store'});if(!r.ok)throw Error('Veri alınamadı');data=await r.json();data.reviews=data.reviews||[];return data}const e=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
